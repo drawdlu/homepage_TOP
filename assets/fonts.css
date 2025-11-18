@@ -1,0 +1,14 @@
+@font-face {
+    font-family: "roboto";
+    src: url("fonts/Roboto-VariableFont_wdth\,wght.woff2") format("woff2");
+    font-weight: 100 900;
+    font-stretch: 75% 100%;
+    font-style: normal;
+}
+
+@font-face{
+    font-family: "playfair-display";
+    src: url("fonts/PlayfairDisplay-VariableFont_wght.woff2") format("woff2");
+    font-weight: 400 900;
+    font-style: normal;
+}
