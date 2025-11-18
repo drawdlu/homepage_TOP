@@ -12,3 +12,12 @@
     font-weight: 400 900;
     font-style: normal;
 }
+
+* { 
+    font-family: "roboto";
+}
+
+h1, h2 {
+    font-family: "playfair-display";
+}
+
