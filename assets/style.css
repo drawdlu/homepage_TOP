@@ -92,7 +92,7 @@ h2 {
 
 .about-me p {
     color: gray;
-    font-size: 1.5rem;
+    font-size: 1.3rem;
 }
 
 .about-me .social-icons {
@@ -114,6 +114,7 @@ main {
 
 main h2 {
     margin-bottom: 1rem;
+    text-align: center;
 }
 
 main .container {
@@ -135,11 +136,20 @@ main .project-card {
 }
 
 .project-card .overview {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    padding: 1.5rem;
+}
+
+.project-card .overview .title {
     display: grid;
     justify-content: space-between;
     grid-template-columns: 3fr 1fr;
-    gap: 2rem;
-    padding: 1.5rem;
+}
+
+.overview .title .name {
+    padding-right: 2ch;
 }
 
 .project-card .icons {
@@ -154,7 +164,6 @@ main .project-card {
 }
 
 .project-card .description {
-    grid-column: 1 / -1;
     color: gray;
     padding-bottom: 4rem;
 }
