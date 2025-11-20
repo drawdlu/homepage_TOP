@@ -184,19 +184,24 @@ footer {
     background-color: #0891b2;
     color: white;
     padding: 5rem 3rem;
-    font-size: 1.5rem;
+    font-size: 1.2rem;
 }
 
 footer .container {
     display: grid;
     grid-template-columns: 1fr 2fr;
-    gap: 4rem;
+    gap: 3rem;
 }
 
 footer .contact-info {
     display: flex;
     flex-direction: column;
     gap: 2rem;
+}
+
+footer .container img {
+    min-height: 80%;
+    object-fit: cover;
 }
 
 .contact-info .number, 
