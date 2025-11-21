@@ -165,11 +165,23 @@ main .container {
 
 main .project-card {
     width: 100%;
-    max-width: 400px;
+    max-width: 500px;
+    flex: 1 1 400px;
     display: flex;
     flex-direction: column;
     box-shadow: 2px 2px 10px -2px #8C8C8C;
     border-radius: 10px;
+}
+
+.project-card .image {
+    height: 300px;
+}
+
+.project-card img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 10px 10px 0 0;
 }
 
 .project-card h3 {
@@ -213,17 +225,6 @@ main .project-card {
     height: 35px;
 }
 
-.project-card .image {
-    height: 300px;
-}
-
-.project-card img {
-    height: 100%;
-    width: 100%;
-    object-fit: cover;
-    border-radius: 10px 10px 0 0;
-}
-
 /* Footer */
 
 footer {
@@ -235,7 +236,7 @@ footer {
 
 footer .container {
     display: grid;
-    grid-template-columns: 1fr 2fr;
+    grid-template-columns: 1.5fr 2fr;
     gap: 3rem;
 }
 
@@ -246,7 +247,7 @@ footer .contact-info {
 }
 
 footer .container img {
-    min-height: 80%;
+    min-height: 100%;
     object-fit: cover;
 }
 
@@ -254,7 +255,7 @@ footer .container img {
 .contact-info .email {
     display: flex;
     align-items: center;
-    gap: 1rem;
+    gap: .5rem;
 }
 
 .contact-info .number svg,
@@ -265,9 +266,9 @@ footer .container img {
 
 .contact-info .social-icons {
     display: flex;
-    gap: 2rem;
+    gap: 1rem;
 }
 
 .contact-info .social-icons svg {
-    height: 45px;
+    height: 35px;
 }
