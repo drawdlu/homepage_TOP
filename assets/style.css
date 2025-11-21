@@ -286,7 +286,7 @@ main .project-card {
 footer {
     background-color: #0891b2;
     color: white;
-    padding: 5rem 3rem;
+    /* padding: 5rem 3rem; */
     font-size: 1.2rem;
 }
 
@@ -300,11 +300,20 @@ footer .contact-info {
     display: flex;
     flex-direction: column;
     gap: 2rem;
+    padding-left: 3rem;
+    padding-top: 5rem;
+    padding-bottom: 5rem;
 }
 
 footer .container img {
     min-height: 100%;
     object-fit: cover;
+}
+
+footer .container .image {
+    padding-top: 5rem;
+    padding-right: 3rem;
+    padding-bottom: 5rem;
 }
 
 .contact-info .number, 
@@ -327,4 +336,30 @@ footer .container img {
 
 .contact-info .social-icons svg {
     height: 35px;
+}
+
+@media (max-width: 768px) {
+    footer .container {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .contact-info h2 {
+        text-align: center;
+    }
+
+    footer .container .image {
+        padding: 0px;
+        height: 600px;
+    }
+
+    footer .container .contact-info {
+        padding: 2rem;
+        gap: 1rem;
+        font-size: 1.5rem;
+    }
+
+    footer .social-icons {
+        justify-content: center;
+    }
 }
